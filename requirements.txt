@@ -1,0 +1,8 @@
+# AutoEmailPósCompra - Dependências Python
+# Instale com: pip install -r requirements.txt
+
+# Biblioteca para carregar variáveis de ambiente
+python-dotenv>=1.0.0
+
+# testes (opcional)
+# pytest>=7.0.0
